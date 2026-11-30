@@ -1,0 +1,10 @@
+/build/
+/install/
+/.validation/
+/.cache/
+/.idea/
+*.o
+*.a
+*.so
+*.swp
+*~
